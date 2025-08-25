@@ -1,0 +1,23 @@
+# ninja log v5
+0	881	1756120976716437174	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	e361870a6de4dc88
+1	810	1756120976646483680	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	d29bb0a0e5a702e8
+3	705	1756120976541799396	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	43351c50a5b0ad04
+2	636	1756120976472237860	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	e4425a27ab47f7b0
+881	983	1756120976820780458	/Users/amirhosseinsamavat/Downloads/BouncyUp-master/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/jcu2gl21/obj/arm64-v8a/libgame.so	87c360d3d380d241
+0	633	1756120976468052365	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	9b034bc5fe5fe807
+1	620	1756120976455795464	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	8089abc32c3d8112
+2	607	1756120976442672939	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	356a904bc9a59d20
+1	670	1756120976506517983	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	832e82bb3afbb24e
+207	344	1756120976166689957	/Users/amirhosseinsamavat/Downloads/BouncyUp-master/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/jcu2gl21/obj/arm64-v8a/libswappywrapper.so	fe2a7dbceb185f67
+3	207	1756120976045770944	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	321d5821258ce734
+5	450	1756124693105007445	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	321d5821258ce734
+450	690	1756124693328799980	/Users/amirhosseinsamavat/Downloads/BouncyUp-master/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/jcu2gl21/obj/arm64-v8a/libswappywrapper.so	fe2a7dbceb185f67
+4	787	1756124693440589184	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	356a904bc9a59d20
+3	798	1756124693451701025	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	8089abc32c3d8112
+3	809	1756124693464010872	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	9b034bc5fe5fe807
+4	813	1756124693467955223	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	e4425a27ab47f7b0
+3	845	1756124693498717109	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	832e82bb3afbb24e
+4	878	1756124693532876677	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	43351c50a5b0ad04
+4	979	1756124693632830246	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	d29bb0a0e5a702e8
+2	1039	1756124693693207347	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	e361870a6de4dc88
+1039	1131	1756124693787241806	/Users/amirhosseinsamavat/Downloads/BouncyUp-master/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/jcu2gl21/obj/arm64-v8a/libgame.so	87c360d3d380d241
